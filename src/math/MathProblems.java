@@ -146,6 +146,20 @@ public class MathProblems {
         return count;
     }
 
+    public static int sumOfDigits(int x) {
+
+        int sum = 1;
+
+        while (x != 0) {
+
+            int last = x % 10;
+            sum *= last;
+            x /= 10;
+        }
+
+        return sum;
+    }
+
     public static void main(String[] args) {
 
         int romanToInt = romanToInt("MCMXCIV");
@@ -166,6 +180,9 @@ public class MathProblems {
 
         int countPrimes = countPrimes(10);
         System.out.println("countPrimes = " + countPrimes);
+
+        int sumDigits = sumOfDigits(123);
+        System.out.println(sumDigits);
 
     }
 }
